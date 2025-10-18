@@ -1,0 +1,31 @@
+.app{
+    display: grid;
+    grid-template-rows: auto 1fr auto;
+    min-height: 100vh;
+}
+
+.minavbar{
+    background-color: rgba(100,0, 200);
+    margin-bottom: 10vh;
+}
+
+.card{
+    transition: 0.5s;
+    box-shadow:  0px 0px 5px 7.5px rgba(0,0,0,0.300);
+    margin: 5%;
+
+}
+.card:hover{
+    cursor: pointer;
+    transform: scale(1.04);
+    transition: 0.5s;
+    box-shadow: 0px 0px 10px 15px rgba(0,0,0,0.300);
+    margin-bottom: 10%;
+}
+
+.modalcss{
+    transition: 1s;
+}
+.modalcss:hover{
+    transition: 1s;
+}
